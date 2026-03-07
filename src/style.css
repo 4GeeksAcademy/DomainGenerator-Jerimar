@@ -3,3 +3,15 @@
 body{
     background: white;
 }
+
+.lista-resaltada li {
+    transition: background-color 0.3s ease; /* Suaviza el efecto */
+    padding: 10px;
+}
+
+.lista-resaltada li:hover {
+    background-color: #f0f0f0; /* Color de fondo al pasar el ratón */
+    color: blue; /* Cambia el color de la letra si quieres */
+    cursor: pointer;
+    font-weight: bold;
+}
